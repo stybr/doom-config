@@ -64,3 +64,4 @@
 (package! tempel)
 (package! typst-ts-mode)
 (package! org-fragtog)
+(package! nhexl-mode)
